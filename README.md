@@ -3,6 +3,7 @@
 > **Assignment:** Developer – Position 1 (Client Web + Martech)  
 > **Company:** Namoza  
 > **Submission:** GitHub Repository + Documentation
+> **Loom link:** https://www.loom.com/share/32df970c2e8942039e4f687181e42138
 
 ---
 
