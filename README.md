@@ -1,10 +1,16 @@
 # Namoza Developer Assignment
-> **Candidate:** Shaswat Raj  
-> **Assignment:** Developer – Position 1 (Client Web + Martech)  
-> **Company:** Namoza  
-> **Submission:** GitHub Repository + Documentation
-> **Loom link:** https://www.loom.com/share/32df970c2e8942039e4f687181e42138
 
+## Candidate Information
+
+**Name:** Shaswat Raj
+
+## Submission Links
+
+### GitHub Repository
+https://github.com/rajShaswat005/Namoza-Developer-Assignment
+
+### Loom Walkthrough
+https://www.loom.com/share/YOUR-LOOM-LINK
 ---
 
 # Overview
